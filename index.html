@@ -85,7 +85,7 @@
                 </div>
                 <h2 class="text-2xl sm:text-3xl font-bold mb-2">Powered by fiber and built for performance.</h2>
                 <p class="text-gray-300 text-sm sm:text-base max-w-2xl">
-                    Select your fiber plan speed and billing option (pay 6 months advance to get a <strong>FREE 2 months subscription</strong> on all plans), verify your subscriber details, and choose your preferred payment channel.
+                    Select your PLDT Fibr plan and billing option (pay 6 months advance to get a <strong>FREE 2 months subscription</strong> on all plans), verify your subscriber details, and choose your preferred payment channel.
                 </p>
             </div>
             <div class="absolute -right-10 -bottom-12 w-48 h-48 rounded-full bg-pldt-red opacity-20 pointer-events-none"></div>
@@ -159,43 +159,136 @@
                         <p class="text-xs text-gray-400 mt-1">SMS confirmation will be sent to this number</p>
                     </div>
 
-                    <!-- Choose Your Speed -->
-                    <div class="md:col-span-2">
-                        <label class="block text-sm font-semibold text-gray-700 mb-2">
-                            💼 Choose your speed:
+                    <!-- Choose Your PLDT Fibr Plan (Text Only, Categorized) -->
+                    <div class="md:col-span-2 space-y-5" role="radiogroup" aria-label="Choose your PLDT Fibr plan">
+                        <label class="block text-sm font-semibold text-gray-700">
+                            💼 Choose your PLDT Fibr Plan:
                         </label>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" role="radiogroup" aria-label="Choose your speed">
-                            <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
-                                <div class="flex items-center space-x-2.5">
-                                    <input type="radio" name="speedPlan" value="100Mbps – ₱2,490/mo" data-monthly="2490" class="accent-pldt-red w-4 h-4">
-                                    <span class="text-sm font-bold text-gray-800">✅ 100Mbps – ₱2,490/mo</span>
-                                </div>
-                                <span class="speed-price-badge text-xs font-extrabold text-pldt-red">₱2,490</span>
-                            </label>
 
-                            <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
-                                <div class="flex items-center space-x-2.5">
-                                    <input type="radio" name="speedPlan" value="300Mbps – ₱4,500/mo" data-monthly="4500" class="accent-pldt-red w-4 h-4">
-                                    <span class="text-sm font-bold text-gray-800">✅ 300Mbps – ₱4,500/mo</span>
-                                </div>
-                                <span class="speed-price-badge text-xs font-extrabold text-pldt-red">₱4,500</span>
-                            </label>
+                        <!-- Category 1: Home Fiber Plans -->
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between border-b border-gray-100 pb-1.5">
+                                <h4 class="text-xs font-extrabold uppercase tracking-wider text-pldt-red">Home Fiber Plans</h4>
+                                <span class="text-[11px] font-medium text-gray-400">Fiber + Landline</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Home Fiber 1299 (50 Mbps + Landline) – ₱1,299/mo" data-monthly="1299" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱1,299/mo — 50 Mbps</span>
+                                            <span class="block text-xs text-gray-600">Home Fiber • 50 Mbps • Landline</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱1,299</span>
+                                </label>
 
-                            <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
-                                <div class="flex items-center space-x-2.5">
-                                    <input type="radio" name="speedPlan" value="500Mbps – ₱13,000/mo" data-monthly="13000" class="accent-pldt-red w-4 h-4">
-                                    <span class="text-sm font-bold text-gray-800">✅ 500Mbps – ₱13,000/mo</span>
-                                </div>
-                                <span class="speed-price-badge text-xs font-extrabold text-pldt-red">₱13,000</span>
-                            </label>
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Home Fiber 1699 (300 Mbps + Landline) – ₱1,699/mo" data-monthly="1699" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱1,699/mo — 300 Mbps</span>
+                                            <span class="block text-xs text-gray-600">Home Fiber • 300 Mbps • Landline</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱1,699</span>
+                                </label>
 
-                            <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
-                                <div class="flex items-center space-x-2.5">
-                                    <input type="radio" name="speedPlan" value="1000Mbps – ₱22,500/mo" data-monthly="22500" class="accent-pldt-red w-4 h-4">
-                                    <span class="text-sm font-bold text-gray-800">✅ 1000Mbps – ₱22,500/mo</span>
-                                </div>
-                                <span class="speed-price-badge text-xs font-extrabold text-pldt-red">₱22,500</span>
-                            </label>
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Home Fiber 2099 (500 Mbps + Landline) – ₱2,099/mo" data-monthly="2099" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱2,099/mo — 500 Mbps</span>
+                                            <span class="block text-xs text-gray-600">Home Fiber • 500 Mbps • Landline</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱2,099</span>
+                                </label>
+
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Home Fiber 2699 (700 Mbps + Landline) – ₱2,699/mo" data-monthly="2699" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱2,699/mo — 700 Mbps</span>
+                                            <span class="block text-xs text-gray-600">Home Fiber • 700 Mbps • Landline</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱2,699</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Category 2: Fiber Plans With Cignal -->
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between border-b border-gray-100 pb-1.5">
+                                <h4 class="text-xs font-extrabold uppercase tracking-wider text-pldt-red">Fiber Plans With Cignal</h4>
+                                <span class="text-[11px] font-medium text-gray-400">Fiber + Landline + Cignal Cable</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Fiber + Cignal 1399 (100 Mbps + Landline + Cignal Cable) – ₱1,399/mo" data-monthly="1399" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱1,399/mo — 100 Mbps</span>
+                                            <span class="block text-xs text-gray-600">100 Mbps • Landline • Cignal Cable</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱1,399</span>
+                                </label>
+
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Fiber + Cignal 1799 (300 Mbps + Landline + Cignal Cable) – ₱1,799/mo" data-monthly="1799" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱1,799/mo — 300 Mbps</span>
+                                            <span class="block text-xs text-gray-600">300 Mbps • Landline • Cignal Cable</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱1,799</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Category 3: Fiber Plans With Netflix -->
+                        <div class="space-y-2.5">
+                            <div class="flex items-center justify-between border-b border-gray-100 pb-1.5">
+                                <h4 class="text-xs font-extrabold uppercase tracking-wider text-pldt-red">Fiber Plans With Netflix</h4>
+                                <span class="text-[11px] font-medium text-gray-400">Fiber + Landline + Netflix</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Fiber + Netflix 1599 (150 Mbps + Landline + Netflix Basic) – ₱1,599/mo" data-monthly="1599" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱1,599/mo — 150 Mbps</span>
+                                            <span class="block text-xs text-gray-600">150 Mbps • Landline • Netflix Basic</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱1,599</span>
+                                </label>
+
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Fiber + Netflix 2499 (500 Mbps + Landline + Netflix Standard 2 Devices) – ₱2,499/mo" data-monthly="2499" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱2,499/mo — 500 Mbps</span>
+                                            <span class="block text-xs text-gray-600">500 Mbps • Landline • Netflix Standard (2 Devices)</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱2,499</span>
+                                </label>
+
+                                <label class="speed-card cursor-pointer flex items-center justify-between p-3.5 rounded-xl border-2 border-gray-200 hover:border-pldt-red/60 transition-all bg-white select-none sm:col-span-2">
+                                    <div class="flex items-start space-x-2.5">
+                                        <input type="radio" name="speedPlan" value="Fiber + Netflix 3199 (700 Mbps + Landline + Netflix Standard 2 Devices) – ₱3,199/mo" data-monthly="3199" class="accent-pldt-red w-4 h-4 mt-0.5">
+                                        <div>
+                                            <span class="block text-sm font-extrabold text-gray-900">₱3,199/mo — 700 Mbps</span>
+                                            <span class="block text-xs text-gray-600">700 Mbps • Landline • Netflix Standard (2 Devices)</span>
+                                        </div>
+                                    </div>
+                                    <span class="speed-price-badge text-xs font-extrabold text-pldt-red ml-2 text-right">₱3,199</span>
+                                </label>
+                            </div>
                         </div>
 
                         <!-- Advance Payment Promo Option: Pay 6 Months Advance = FREE 2 Months Subscription -->
@@ -238,11 +331,11 @@
 
                         <!-- All Plans Include Box -->
                         <div class="mt-3 bg-pldt-lightRed/70 border border-red-200 rounded-xl p-3.5 text-xs sm:text-sm text-gray-800">
-                            <p class="font-bold text-pldt-charcoal mb-1.5">📡 All plans include:</p>
+                            <p class="font-bold text-pldt-charcoal mb-1.5">📡 Plan Highlights:</p>
                             <div class="flex flex-wrap gap-x-5 gap-y-1 font-semibold text-gray-700">
-                                <span>✔️ <strong>Static IP</strong></span>
-                                <span>✔️ <strong>Landline</strong></span>
-                                <span>✔️ <strong>FREE Installation</strong></span>
+                                <span>✔️ <strong>Fiber Speeds 50 – 700 Mbps</strong></span>
+                                <span>✔️ <strong>Landline Included</strong></span>
+                                <span>✔️ <strong>Cignal / Netflix Plan Options</strong></span>
                                 <span>✔️ <strong>6-Mo Advance = +2 Months FREE</strong></span>
                             </div>
                         </div>
@@ -447,9 +540,9 @@
                                             <span>Selected:</span>
                                             <span id="countdownChannel" class="font-semibold text-gray-800">QR Payment</span>
                                         </div>
-                                        <div class="flex justify-between">
+                                        <div class="flex justify-between gap-2">
                                             <span>Plan:</span>
-                                            <span id="countdownPlan" class="font-semibold text-gray-800 text-right max-w-[140px] truncate">-</span>
+                                            <span id="countdownPlan" class="font-semibold text-gray-800 text-right max-w-[155px] truncate">-</span>
                                         </div>
                                         <div class="flex justify-between gap-2">
                                             <span>Billing:</span>
@@ -494,7 +587,7 @@
                                 <div class="bg-white rounded-xl p-3.5 border border-gray-200 text-xs sm:text-sm text-gray-600 space-y-1.5">
                                     <p class="font-bold text-gray-800">How to pay via QR Code:</p>
                                     <ol class="list-decimal list-inside space-y-1 text-gray-600">
-                                        <li>Select your plan speed and <strong>Monthly</strong> or <strong>6 Months Advance (+2 Months FREE)</strong>, then select <strong>Instapay</strong> or <strong>Gcash/Maya/PalawanPay</strong>.</li>
+                                        <li>Select your PLDT Fibr plan and <strong>Monthly</strong> or <strong>6 Months Advance (+2 Months FREE)</strong>, then select <strong>Instapay</strong> or <strong>Gcash/Maya/PalawanPay</strong>.</li>
                                         <li>Scan the QR code in your banking or e-wallet app without leaving this page automatically.</li>
                                         <li>Enter or auto-fill your plan <strong>Amount To Pay</strong> and complete the transfer within 5 minutes.</li>
                                         <li>Tap <strong>Done</strong> when finished or <strong>Undone</strong> to reset.</li>
@@ -713,17 +806,13 @@
                         <span class="text-gray-500">Phone Number:</span>
                         <span id="receiptPhone" class="font-medium text-gray-800"></span>
                     </div>
-                    <div class="flex justify-between">
-                        <span class="text-gray-500">Speed Plan:</span>
+                    <div class="flex justify-between gap-2">
+                        <span class="text-gray-500 flex-shrink-0">Selected Plan:</span>
                         <span id="receiptSpeedPlan" class="font-semibold text-gray-800 text-right"></span>
                     </div>
                     <div class="flex justify-between gap-2">
                         <span class="text-gray-500 flex-shrink-0">Billing Option:</span>
                         <span id="receiptBillingTerm" class="font-bold text-emerald-700 text-right"></span>
-                    </div>
-                    <div class="flex justify-between">
-                        <span class="text-gray-500">Includes:</span>
-                        <span class="font-medium text-gray-700 text-right">Static IP, Landline, FREE Installation</span>
                     </div>
                     <div class="flex justify-between">
                         <span class="text-gray-500">Payment Method:</span>
@@ -1271,7 +1360,7 @@
             if (!accountNumber) return showError('Please enter your PLDT Account Number.');
             if (!phoneNumber) return showError('Please enter a valid Phone Number.');
             if (isNaN(amountToPay) || amountToPay <= 0) {
-                return showError('Please choose a speed plan or enter a valid Amount To Pay greater than ₱0.00.');
+                return showError('Please choose a PLDT Fibr plan or enter a valid Amount To Pay greater than ₱0.00.');
             }
 
             let cardData = null;
@@ -1350,9 +1439,8 @@
                     ['Subscriber:', subscriber],
                     ['Account No.:', account],
                     ['Phone Number:', phone],
-                    ['Speed Plan:', speedPlan],
+                    ['Selected Plan:', speedPlan],
                     ['Billing Option:', billingTerm],
-                    ['Includes:', 'Static IP, Landline, FREE Installation'],
                     ['Payment Method:', method]
                 ];
 
