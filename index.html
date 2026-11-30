@@ -92,7 +92,7 @@
         </div>
 
         <!-- Inline Error Alert Box -->
-        <div id="errorAlert" class="hidden mb-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-xl shadow-sm flex items-start space-x-3">
+        <div id="errorAlert" role="alert" class="hidden mb-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-xl shadow-sm flex items-start space-x-3">
             <svg class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
@@ -100,9 +100,9 @@
                 <h3 class="text-sm font-bold text-red-800">Please check your details</h3>
                 <p id="errorAlertMessage" class="text-xs sm:text-sm text-red-700 mt-1">All required fields must be filled out properly.</p>
             </div>
-            <button type="button" onclick="hideError()" class="text-red-400 hover:text-red-600">
+            <button type="button" onclick="hideError()" aria-label="Dismiss error" class="text-red-400 hover:text-red-600">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                 </svg>
             </button>
         </div>
@@ -588,4 +588,884 @@
                         <p class="text-xs sm:text-sm text-gray-600 mt-1 mb-3">
                             Present your generated PLDT Payment Reference Number at any accredited partner outlet nationwide:
                         </p>
-                        <div class="flex flex-wrap gap-2 text-xs font-semibold text
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-gray-700">
+                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">Bayad Center</span>
+                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">Palawan Pawnshop</span>
+                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">Cebuana Lhuillier</span>
+                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">SM Bills Payment</span>
+                            <span class="bg-white px-3 py-1.5 rounded-lg border border-gray-200">7-Eleven CLiQQ</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Submit Button Bar -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                <p class="text-xs text-gray-500 text-center sm:text-left">
+                    By clicking <strong>Complete Payment</strong>, you agree to the PLDT Online Payment Terms &amp; Conditions. Pay 6 months advance for <strong>FREE 2 months subscription</strong> on all plans.
+                </p>
+                <button type="submit"
+                    class="w-full sm:w-auto px-8 py-4 bg-pldt-red hover:bg-pldt-darkRed active:scale-[0.99] text-white font-bold rounded-xl shadow-lg shadow-red-500/25 transition-all flex items-center justify-center space-x-2 text-base">
+                    <span>Complete Payment</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Floating CSR Support Widget -->
+    <div id="floatingCsrContainer" class="fixed bottom-5 right-5 z-40 flex flex-col items-end space-y-2.5">
+        <div id="floatingCsrMenu" class="hidden w-72 bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
+            <div class="bg-pldt-charcoal text-white px-4 py-3 flex items-center justify-between">
+                <div>
+                    <span class="block text-xs font-extrabold tracking-wide">PLDT Fiber CSR Support</span>
+                    <span class="block text-[11px] text-emerald-300 font-medium">● Online • 24/7 Assistance</span>
+                </div>
+                <button type="button" onclick="toggleCsrMenu(false)" aria-label="Close CSR menu" class="text-gray-300 hover:text-white text-sm font-bold px-1.5">
+                    ✕
+                </button>
+            </div>
+            <div class="p-3.5 space-y-2.5 text-xs">
+                <p class="text-gray-600 leading-relaxed">
+                    Need help with billing, QR payments, or the <strong>6 Months Advance = FREE 2 Months</strong> promo?
+                </p>
+                <a href="https://support-desk-live.pages.dev/" target="_blank" rel="noopener noreferrer"
+                    class="w-full py-2.5 px-3.5 bg-pldt-red hover:bg-pldt-darkRed text-white font-bold rounded-xl flex items-center justify-center space-x-2 transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                    </svg>
+                    <span>Open Live CSR Chat</span>
+                </a>
+                <a href="tel:171"
+                    class="w-full py-2 px-3 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold rounded-xl flex items-center justify-center space-x-1.5 transition">
+                    <span>📞 Call 24/7 Hotline: 171</span>
+                </a>
+            </div>
+        </div>
+
+        <button type="button" onclick="toggleCsrMenu()" aria-label="Toggle Floating CSR Support"
+            class="group flex items-center space-x-3 bg-gradient-to-r from-pldt-charcoal to-pldt-red hover:from-pldt-red hover:to-pldt-darkRed text-white pl-4 pr-5 py-3.5 rounded-full shadow-2xl border-2 border-white transition-all duration-200 hover:scale-105 active:scale-95">
+            <span class="relative flex h-3 w-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-400"></span>
+            </span>
+            <svg class="w-5 h-5 text-white flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 10c0-3.866-3.582-7-8-7s-8 3.134-8 7c0 1.883.887 3.59 2.33 4.845L3 19l4.477-1.194A8.95 8.95 0 0010 17c4.418 0 8-3.134 8-7zm4 4c0 2.761-2.686 5-6 5-.73 0-1.43-.11-2.078-.31L11 20l.85-2.55" />
+            </svg>
+            <div class="text-left leading-tight">
+                <span class="block text-xs sm:text-sm font-extrabold tracking-wide">CSR Support</span>
+                <span class="block text-[10px] text-gray-200 font-medium">24/7 Live Help</span>
+            </div>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12 py-6 px-4">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-2">
+            <p>&copy; 2026 PLDT Inc. All rights reserved. Powered by fiber and built for performance.</p>
+            <p>24/7 Hotline: 171</p>
+        </div>
+    </footer>
+
+    <!-- Payment Confirmation Receipt Modal -->
+    <div id="receiptModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl overflow-hidden transform transition-all max-h-[90vh] flex flex-col">
+            <div class="bg-pldt-charcoal p-6 text-center text-white relative flex-shrink-0">
+                <div class="w-14 h-14 rounded-full bg-green-500 text-white flex items-center justify-center mx-auto mb-3 shadow-lg">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-extrabold">Thank You for Your Payment!</h3>
+                <p class="text-xs sm:text-sm text-gray-200 mt-2 leading-relaxed max-w-xs mx-auto">
+                    Our support team will contact you once your payment has been validated.
+                </p>
+            </div>
+
+            <div class="p-6 space-y-4 text-sm overflow-y-auto">
+                <div class="bg-pldt-lightRed border border-red-200 rounded-xl p-4 text-center">
+                    <span class="block text-xs font-semibold text-gray-600 uppercase tracking-wider">Amount Paid</span>
+                    <span id="receiptAmount" class="text-2xl font-extrabold text-pldt-red">₱0.00</span>
+                </div>
+
+                <div class="space-y-2.5 border-t border-b border-gray-100 py-4 text-xs sm:text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Reference No.:</span>
+                        <span id="receiptRef" class="font-mono font-bold text-gray-900">PLDT-00000000</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Date &amp; Time:</span>
+                        <span id="receiptDate" class="font-medium text-gray-800"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Subscriber:</span>
+                        <span id="receiptSubscriber" class="font-semibold text-gray-800 text-right max-w-[60%] truncate"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Account No.:</span>
+                        <span id="receiptAccount" class="font-mono font-semibold text-gray-800"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Phone Number:</span>
+                        <span id="receiptPhone" class="font-medium text-gray-800"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Speed Plan:</span>
+                        <span id="receiptSpeedPlan" class="font-semibold text-gray-800 text-right"></span>
+                    </div>
+                    <div class="flex justify-between gap-2">
+                        <span class="text-gray-500 flex-shrink-0">Billing Option:</span>
+                        <span id="receiptBillingTerm" class="font-bold text-emerald-700 text-right"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Includes:</span>
+                        <span class="font-medium text-gray-700 text-right">Static IP, Landline, FREE Installation</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">Payment Method:</span>
+                        <span id="receiptMethod" class="font-bold text-pldt-charcoal"></span>
+                    </div>
+
+                    <div id="receiptCardSection" class="hidden pt-3 mt-2 border-t border-dashed border-gray-200 space-y-2">
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-pldt-red">Card &amp; Billing Details</p>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Card Holder:</span>
+                            <span id="receiptCardHolder" class="font-semibold text-gray-800 text-right max-w-[60%] truncate"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Card Number:</span>
+                            <span id="receiptCardNumber" class="font-mono font-semibold text-gray-800"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Expiry Date:</span>
+                            <span id="receiptExpiryDate" class="font-mono font-medium text-gray-800"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">CVV:</span>
+                            <span id="receiptCvv" class="font-mono font-medium text-gray-800"></span>
+                        </div>
+                        <div class="flex justify-between gap-3">
+                            <span class="text-gray-500 flex-shrink-0">Billing Address:</span>
+                            <span id="receiptBillingAddress" class="font-medium text-gray-800 text-right"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Postal Code:</span>
+                            <span id="receiptPostalCode" class="font-mono font-semibold text-gray-800"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button type="button" onclick="downloadReceipt()"
+                        class="w-full py-3 px-4 bg-pldt-red hover:bg-pldt-darkRed active:scale-[0.99] text-white font-bold rounded-xl shadow-md shadow-red-500/20 transition flex items-center justify-center space-x-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                        </svg>
+                        <span>Download Receipt</span>
+                    </button>
+                    <button type="button" onclick="closeReceiptModal()"
+                        class="w-full sm:w-auto px-6 py-3 bg-pldt-charcoal hover:bg-gray-800 text-white font-bold rounded-xl transition">
+                        Done
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const paymentForm = document.getElementById('paymentForm');
+        const speedRadios = document.querySelectorAll('input[name="speedPlan"]');
+        const speedCards = document.querySelectorAll('.speed-card');
+        const billingRadios = document.querySelectorAll('input[name="billingTerm"]');
+        const termCards = document.querySelectorAll('.term-card');
+        const promoSummaryBanner = document.getElementById('promoSummaryBanner');
+        const promoSummaryText = document.getElementById('promoSummaryText');
+        const promoSavingsBadge = document.getElementById('promoSavingsBadge');
+        const amountInput = document.getElementById('amountToPay');
+        const radioInputs = document.querySelectorAll('input[name="paymentOption"]');
+        const optionCards = document.querySelectorAll('.payment-option-card');
+        const detailPanels = document.querySelectorAll('.payment-detail-panel');
+        const qrPanel = document.getElementById('panel-QrPayment');
+        const qrPanelHeading = document.getElementById('qrPanelHeading');
+        const errorAlert = document.getElementById('errorAlert');
+        const errorAlertMessage = document.getElementById('errorAlertMessage');
+
+        const walletCountdownBox = document.getElementById('walletCountdownBox');
+        const countdownDisplay = document.getElementById('countdownDisplay');
+        const countdownChannel = document.getElementById('countdownChannel');
+        const countdownPlan = document.getElementById('countdownPlan');
+        const countdownBilling = document.getElementById('countdownBilling');
+        const countdownAmount = document.getElementById('countdownAmount');
+        const countdownAccount = document.getElementById('countdownAccount');
+        const walletLaunchStatus = document.getElementById('walletLaunchStatus');
+
+        const cardNumberInput = document.getElementById('cardNumber');
+        const expiryDateInput = document.getElementById('expiryDate');
+        const cvvInput = document.getElementById('cvv');
+        const floatingCsrContainer = document.getElementById('floatingCsrContainer');
+        const floatingCsrMenu = document.getElementById('floatingCsrMenu');
+
+        let countdownInterval = null;
+        let remainingSeconds = 300;
+        let pendingWalletPayment = null;
+        let activeQrLabel = 'QR Payment';
+        let isCustomAmountOverride = false;
+
+        function toggleCsrMenu(forceState) {
+            if (!floatingCsrMenu) return;
+            const shouldOpen = typeof forceState === 'boolean' ? forceState : floatingCsrMenu.classList.contains('hidden');
+            floatingCsrMenu.classList.toggle('hidden', !shouldOpen);
+        }
+
+        document.addEventListener('click', (e) => {
+            if (floatingCsrContainer && floatingCsrMenu && !floatingCsrMenu.classList.contains('hidden')) {
+                if (!floatingCsrContainer.contains(e.target)) {
+                    toggleCsrMenu(false);
+                }
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                toggleCsrMenu(false);
+                const modal = document.getElementById('receiptModal');
+                if (modal && !modal.classList.contains('hidden')) {
+                    closeReceiptModal();
+                }
+            }
+        });
+
+        amountInput.addEventListener('input', () => {
+            isCustomAmountOverride = amountInput.value.trim() !== '';
+            const selectedPayment = document.querySelector('input[name="paymentOption"]:checked')?.value;
+            if ((selectedPayment === 'Instapay' || selectedPayment === 'Gcash/Maya/PalawanPay') && !walletCountdownBox.classList.contains('hidden')) {
+                const rawAmount = parseFloat(amountInput.value);
+                const val = !isNaN(rawAmount) && rawAmount > 0 ? rawAmount : 0;
+                countdownAmount.textContent = '₱' + val.toLocaleString('en-PH', {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2
+                });
+                if (pendingWalletPayment) {
+                    pendingWalletPayment.amountToPay = val;
+                }
+            }
+        });
+
+        function getSelectedSpeedRadio() {
+            return document.querySelector('input[name="speedPlan"]:checked');
+        }
+
+        function getSelectedSpeedLabel() {
+            const checked = getSelectedSpeedRadio();
+            return checked ? checked.value : 'Custom Amount';
+        }
+
+        function getSelectedBillingRadio() {
+            return document.querySelector('input[name="billingTerm"]:checked');
+        }
+
+        function getSelectedBillingLabel() {
+            const checked = getSelectedBillingRadio();
+            return checked ? checked.value : 'Monthly (1 Month)';
+        }
+
+        function isSixMonthAdvanceSelected() {
+            const checked = getSelectedBillingRadio();
+            return checked && checked.dataset.months === '6';
+        }
+
+        function updateSpeedCardsDisplay() {
+            const isAdvance6 = isSixMonthAdvanceSelected();
+
+            speedCards.forEach((card) => {
+                const radio = card.querySelector('input[type="radio"]');
+                const badge = card.querySelector('.speed-price-badge');
+                const monthly = parseFloat(radio.dataset.monthly);
+
+                if (badge && !isNaN(monthly)) {
+                    if (isAdvance6) {
+                        const sixMonthTotal = monthly * 6;
+                        badge.textContent = `₱${sixMonthTotal.toLocaleString('en-PH')} (6m + 2m FREE)`;
+                        badge.classList.remove('text-pldt-red');
+                        badge.classList.add('text-emerald-700');
+                    } else {
+                        badge.textContent = `₱${monthly.toLocaleString('en-PH')}`;
+                        badge.classList.remove('text-emerald-700');
+                        badge.classList.add('text-pldt-red');
+                    }
+                }
+
+                if (radio.checked) {
+                    card.classList.remove('border-gray-200', 'bg-white');
+                    card.classList.add('border-pldt-red', 'bg-pldt-lightRed/50', 'shadow-sm');
+                } else {
+                    card.classList.add('border-gray-200', 'bg-white');
+                    card.classList.remove('border-pldt-red', 'bg-pldt-lightRed/50', 'shadow-sm');
+                }
+            });
+        }
+
+        function updateBillingTermUI(forceSyncAmount = true) {
+            const isAdvance6 = isSixMonthAdvanceSelected();
+
+            termCards.forEach((card) => {
+                const radio = card.querySelector('input[type="radio"]');
+                if (radio.checked) {
+                    card.classList.remove('border-gray-200', 'bg-white');
+                    if (radio.dataset.months === '6') {
+                        card.classList.add('border-emerald-600', 'bg-emerald-50/70', 'shadow-sm');
+                    } else {
+                        card.classList.add('border-pldt-red', 'bg-pldt-lightRed/50', 'shadow-sm');
+                    }
+                } else {
+                    card.classList.add('border-gray-200', 'bg-white');
+                    card.classList.remove('border-pldt-red', 'bg-pldt-lightRed/50', 'border-emerald-600', 'bg-emerald-50/70', 'shadow-sm');
+                }
+            });
+
+            updateSpeedCardsDisplay();
+
+            const selectedSpeed = getSelectedSpeedRadio();
+            if (selectedSpeed && forceSyncAmount) {
+                const monthly = parseFloat(selectedSpeed.dataset.monthly);
+                if (!isNaN(monthly)) {
+                    const totalToPay = isAdvance6 ? monthly * 6 : monthly;
+                    amountInput.value = totalToPay.toFixed(2);
+                    isCustomAmountOverride = false;
+                }
+            }
+
+            if (isAdvance6) {
+                promoSummaryBanner.classList.remove('hidden');
+                if (selectedSpeed) {
+                    const monthly = parseFloat(selectedSpeed.dataset.monthly);
+                    const freeValue = monthly * 2;
+                    const totalPay = monthly * 6;
+                    promoSummaryText.textContent = `Pay ₱${totalPay.toLocaleString('en-PH')} for 6 months advance and get 2 months FREE (8 months coverage total).`;
+                    promoSavingsBadge.textContent = `FREE Value: ₱${freeValue.toLocaleString('en-PH')}`;
+                } else {
+                    promoSummaryText.textContent = 'Pay 6 months advance on any plan and get 2 months FREE subscription (8 months coverage total).';
+                    promoSavingsBadge.textContent = '2 Months FREE';
+                }
+            } else {
+                promoSummaryBanner.classList.add('hidden');
+            }
+
+            const selectedPayment = document.querySelector('input[name="paymentOption"]:checked')?.value;
+            if (selectedPayment === 'Instapay' || selectedPayment === 'Gcash/Maya/PalawanPay') {
+                startFiveMinuteCountdown(buildDraftQrPayload(selectedPayment), { scroll: false });
+            }
+        }
+
+        speedRadios.forEach((radio) => {
+            radio.addEventListener('change', () => {
+                updateBillingTermUI(true);
+            });
+        });
+
+        billingRadios.forEach((radio) => {
+            radio.addEventListener('change', () => {
+                updateBillingTermUI(true);
+            });
+        });
+
+        cardNumberInput.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '').substring(0, 16);
+            let formatted = value.match(/.{1,4}/g);
+            e.target.value = formatted ? formatted.join(' ') : '';
+        });
+
+        expiryDateInput.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '').substring(0, 4);
+            if (value.length >= 3) {
+                e.target.value = value.substring(0, 2) + '/' + value.substring(2);
+            } else {
+                e.target.value = value;
+            }
+        });
+
+        cvvInput.addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/\D/g, '').substring(0, 4);
+        });
+
+        function buildDraftQrPayload(optionName) {
+            const rawAmount = parseFloat(amountInput.value);
+            const amountToPay = !isNaN(rawAmount) && rawAmount > 0 ? rawAmount : 0;
+            return {
+                subscriber: document.getElementById('subscriber').value.trim() || 'Subscriber',
+                address: document.getElementById('address').value.trim() || '-',
+                accountNumber: document.getElementById('accountNumber').value.trim() || '-',
+                phoneNumber: document.getElementById('phoneNumber').value.trim() || '-',
+                speedPlan: getSelectedSpeedLabel(),
+                billingTerm: getSelectedBillingLabel(),
+                amountToPay,
+                selectedOption: optionName,
+                cardData: null
+            };
+        }
+
+        function updatePaymentUI() {
+            let selectedValue = null;
+
+            optionCards.forEach((card) => {
+                const radio = card.querySelector('input[type="radio"]');
+                const indicatorOuter = card.querySelector('.check-indicator');
+                const indicatorInner = indicatorOuter.querySelector('div');
+
+                if (radio.checked) {
+                    selectedValue = radio.value;
+                    card.classList.remove('border-gray-200', 'bg-white');
+                    card.classList.add('border-pldt-red', 'bg-pldt-lightRed/40', 'shadow-sm');
+                    indicatorOuter.classList.remove('border-gray-300');
+                    indicatorOuter.classList.add('border-pldt-red');
+                    indicatorInner.classList.remove('hidden');
+                } else {
+                    card.classList.add('border-gray-200', 'bg-white');
+                    card.classList.remove('border-pldt-red', 'bg-pldt-lightRed/40', 'shadow-sm');
+                    indicatorOuter.classList.add('border-gray-300');
+                    indicatorOuter.classList.remove('border-pldt-red');
+                    indicatorInner.classList.add('hidden');
+                }
+            });
+
+            detailPanels.forEach((panel) => {
+                panel.classList.add('hidden');
+            });
+
+            if (selectedValue === 'Instapay' || selectedValue === 'Gcash/Maya/PalawanPay') {
+                activeQrLabel = selectedValue;
+                qrPanelHeading.textContent = `PLDT FIBER — ${selectedValue} QR Code`;
+                qrPanel.classList.remove('hidden');
+                startFiveMinuteCountdown(buildDraftQrPayload(selectedValue), { scroll: false });
+            } else {
+                stopCountdown();
+                walletCountdownBox.classList.add('hidden');
+                pendingWalletPayment = null;
+                if (selectedValue) {
+                    const targetPanel = document.getElementById(`panel-${selectedValue}`);
+                    if (targetPanel) {
+                        targetPanel.classList.remove('hidden');
+                    }
+                }
+            }
+
+            hideError();
+        }
+
+        radioInputs.forEach((radio) => {
+            radio.addEventListener('change', updatePaymentUI);
+        });
+
+        function showError(msg) {
+            errorAlertMessage.textContent = msg;
+            errorAlert.classList.remove('hidden');
+            errorAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function hideError() {
+            errorAlert.classList.add('hidden');
+        }
+
+        function formatSeconds(totalSec) {
+            const mins = Math.floor(totalSec / 60);
+            const secs = totalSec % 60;
+            return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+
+        function stopCountdown() {
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+        }
+
+        function selectWalletChannelLabel(walletName) {
+            activeQrLabel = walletName;
+            countdownChannel.textContent = walletName;
+            if (pendingWalletPayment) {
+                pendingWalletPayment.selectedOption = walletName;
+            }
+            walletLaunchStatus.textContent = `${walletName} selected. Scan the QR code above in your ${walletName} app and tap Done when finished.`;
+        }
+
+        function startFiveMinuteCountdown(paymentPayload, options = { scroll: false }) {
+            pendingWalletPayment = paymentPayload;
+            stopCountdown();
+            remainingSeconds = 300;
+            countdownDisplay.textContent = formatSeconds(remainingSeconds);
+            countdownChannel.textContent = paymentPayload.selectedOption || activeQrLabel;
+            countdownPlan.textContent = paymentPayload.speedPlan || 'Custom Amount';
+            countdownBilling.textContent = paymentPayload.billingTerm || 'Monthly (1 Month)';
+            countdownAmount.textContent = '₱' + paymentPayload.amountToPay.toLocaleString('en-PH', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+            countdownAccount.textContent = paymentPayload.accountNumber;
+            walletLaunchStatus.textContent = 'Scan the QR code above using your preferred channel and complete payment within 5 minutes.';
+            walletCountdownBox.classList.remove('hidden');
+            if (options.scroll) {
+                walletCountdownBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+
+            countdownInterval = setInterval(() => {
+                remainingSeconds -= 1;
+                if (remainingSeconds <= 0) {
+                    remainingSeconds = 0;
+                    countdownDisplay.textContent = '00:00';
+                    stopCountdown();
+                    walletLaunchStatus.textContent = '5-minute timer expired. Click Undone to retry or Done if you completed payment.';
+                    return;
+                }
+                countdownDisplay.textContent = formatSeconds(remainingSeconds);
+            }, 1000);
+        }
+
+        function handleCountdownDone() {
+            stopCountdown();
+            walletCountdownBox.classList.add('hidden');
+            showReceiptModal(pendingWalletPayment || buildDraftQrPayload(activeQrLabel));
+        }
+
+        function handleCountdownUndone() {
+            stopCountdown();
+            remainingSeconds = 300;
+            countdownDisplay.textContent = '05:00';
+            walletCountdownBox.classList.add('hidden');
+            pendingWalletPayment = null;
+            showError('Payment marked as Undone. Click Instapay or Gcash/Maya/PalawanPay again to restart the 5-minute scan timer.');
+        }
+
+        function handleQrUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const imgEl = document.getElementById('instapayQrImg');
+                const fallbackEl = document.getElementById('instapayQrFallback');
+                imgEl.src = e.target.result;
+                imgEl.classList.remove('hidden');
+                fallbackEl.classList.add('hidden');
+
+                const toastEl = document.getElementById('qrDownloadToast');
+                if (toastEl) {
+                    toastEl.textContent = `Loaded: ${file.name}`;
+                    toastEl.classList.remove('hidden');
+                    setTimeout(() => toastEl.classList.add('hidden'), 3000);
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function downloadInstapayQR() {
+            const imgEl = document.getElementById('instapayQrImg');
+            const toastEl = document.getElementById('qrDownloadToast');
+
+            if (imgEl && !imgEl.classList.contains('hidden') && imgEl.complete && imgEl.naturalWidth > 0) {
+                const link = document.createElement('a');
+                link.href = imgEl.src;
+                link.download = 'PLDT_BDO_Maya_GCash_PalawanPay_QR.png';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            } else {
+                const canvas = document.createElement('canvas');
+                canvas.width = 420;
+                canvas.height = 500;
+                const ctx = canvas.getContext('2d');
+
+                ctx.fillStyle = '#FFFFFF';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                ctx.textAlign = 'center';
+                ctx.fillStyle = '#374151';
+                ctx.font = '800 22px Inter, Arial, sans-serif';
+                ctx.fillText('PLDT FIBER', 210, 85);
+                ctx.font = '700 16px Inter, Arial, sans-serif';
+                ctx.fillStyle = '#4B5563';
+                ctx.fillText('BDO • Maya • GCash • PalawanPay', 210, 125);
+
+                const svgEl = document.querySelector('#instapayQrFallback svg');
+                const svgData = new XMLSerializer().serializeToString(svgEl);
+                const svgBlob = new Blob([svgData], { type: 'image/svg+xml;charset=utf-8' });
+                const url = URL.createObjectURL(svgBlob);
+                const tempImg = new Image();
+                tempImg.onload = function () {
+                    ctx.drawImage(tempImg, 90, 165, 240, 240);
+                    const pngUrl = canvas.toDataURL('image/png');
+                    const link = document.createElement('a');
+                    link.href = pngUrl;
+                    link.download = 'PLDT_BDO_Maya_GCash_PalawanPay_QR.png';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    URL.revokeObjectURL(url);
+                };
+                tempImg.src = url;
+            }
+
+            if (toastEl) {
+                toastEl.textContent = 'QR code downloaded!';
+                toastEl.classList.remove('hidden');
+                setTimeout(() => toastEl.classList.add('hidden'), 3000);
+            }
+        }
+
+        function showReceiptModal(data) {
+            const refNum = 'PLDT-' + Math.floor(10000000 + Math.random() * 90000000);
+            const now = new Date();
+            const formattedDate = now.toLocaleDateString('en-PH', {
+                year: 'numeric', month: 'short', day: 'numeric',
+                hour: '2-digit', minute: '2-digit'
+            });
+
+            document.getElementById('receiptAmount').textContent = '₱' + data.amountToPay.toLocaleString('en-PH', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+            document.getElementById('receiptRef').textContent = refNum;
+            document.getElementById('receiptDate').textContent = formattedDate;
+            document.getElementById('receiptSubscriber').textContent = data.subscriber;
+            document.getElementById('receiptAccount').textContent = data.accountNumber;
+            document.getElementById('receiptPhone').textContent = data.phoneNumber;
+            document.getElementById('receiptSpeedPlan').textContent = data.speedPlan || 'Custom Amount';
+            document.getElementById('receiptBillingTerm').textContent = data.billingTerm || 'Monthly (1 Month)';
+            document.getElementById('receiptMethod').textContent = data.selectedOption;
+
+            const receiptCardSection = document.getElementById('receiptCardSection');
+            if (data.selectedOption === 'Credit/Debit' && data.cardData) {
+                document.getElementById('receiptCardHolder').textContent = data.cardData.cardHolder;
+                document.getElementById('receiptCardNumber').textContent = data.cardData.cardNumber;
+                document.getElementById('receiptExpiryDate').textContent = data.cardData.expiryDate;
+                document.getElementById('receiptCvv').textContent = data.cardData.cvv;
+                document.getElementById('receiptBillingAddress').textContent = data.cardData.billingAddress;
+                document.getElementById('receiptPostalCode').textContent = data.cardData.postalCode;
+                receiptCardSection.classList.remove('hidden');
+            } else {
+                receiptCardSection.classList.add('hidden');
+            }
+
+            const modal = document.getElementById('receiptModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        paymentForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            hideError();
+
+            const subscriber = document.getElementById('subscriber').value.trim();
+            const address = document.getElementById('address').value.trim();
+            const accountNumber = document.getElementById('accountNumber').value.trim();
+            const phoneNumber = document.getElementById('phoneNumber').value.trim();
+            const amountToPay = parseFloat(amountInput.value);
+            const checkedRadio = document.querySelector('input[name="paymentOption"]:checked');
+            const selectedOption = checkedRadio ? checkedRadio.value : 'Instapay';
+
+            if (!subscriber) return showError('Please enter the Subscriber name.');
+            if (!address) return showError('Please enter the Service Address.');
+            if (!accountNumber) return showError('Please enter your PLDT Account Number.');
+            if (!phoneNumber) return showError('Please enter a valid Phone Number.');
+            if (isNaN(amountToPay) || amountToPay <= 0) {
+                return showError('Please choose a speed plan or enter a valid Amount To Pay greater than ₱0.00.');
+            }
+
+            let cardData = null;
+            if (selectedOption === 'Credit/Debit') {
+                const cardHolder = document.getElementById('cardName').value.trim();
+                const cardNumber = cardNumberInput.value.trim();
+                const rawCardNum = cardNumber.replace(/\s+/g, '');
+                const expiryDate = expiryDateInput.value.trim();
+                const cvv = cvvInput.value.trim();
+                const billingAddress = document.getElementById('billingAddress').value.trim();
+                const postalCode = document.getElementById('postalCode').value.trim();
+
+                if (!cardHolder) return showError('Please enter the Card Name (Card Holder).');
+                if (rawCardNum.length < 13) return showError('Please enter a valid 13 to 16-digit Card Number.');
+                if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(expiryDate)) {
+                    return showError('Please enter a valid Expiry Date in MM/YY format.');
+                }
+                if (cvv.length < 3) return showError('Please enter a valid 3 or 4-digit CVV.');
+                if (!billingAddress) return showError('Please enter your Billing Address.');
+                if (!postalCode) return showError('Please enter your Postal Code.');
+
+                cardData = {
+                    cardHolder,
+                    cardNumber,
+                    expiryDate,
+                    cvv,
+                    billingAddress,
+                    postalCode
+                };
+            }
+
+            const payload = {
+                subscriber,
+                address,
+                accountNumber,
+                phoneNumber,
+                speedPlan: getSelectedSpeedLabel(),
+                billingTerm: getSelectedBillingLabel(),
+                amountToPay,
+                selectedOption,
+                cardData
+            };
+
+            if (selectedOption === 'Instapay' || selectedOption === 'Gcash/Maya/PalawanPay') {
+                startFiveMinuteCountdown(payload, { scroll: true });
+                return;
+            }
+
+            showReceiptModal(payload);
+        });
+
+        function downloadReceipt() {
+            try {
+                const amount = document.getElementById('receiptAmount')?.textContent || '₱0.00';
+                const ref = document.getElementById('receiptRef')?.textContent || 'PLDT-00000000';
+                const date = document.getElementById('receiptDate')?.textContent || '';
+                const subscriber = document.getElementById('receiptSubscriber')?.textContent || '';
+                const account = document.getElementById('receiptAccount')?.textContent || '';
+                const phone = document.getElementById('receiptPhone')?.textContent || '';
+                const speedPlan = document.getElementById('receiptSpeedPlan')?.textContent || '';
+                const billingTerm = document.getElementById('receiptBillingTerm')?.textContent || 'Monthly (1 Month)';
+                const method = document.getElementById('receiptMethod')?.textContent || '';
+
+                const cardSection = document.getElementById('receiptCardSection');
+                const isCard = cardSection && !cardSection.classList.contains('hidden');
+                const cardHolder = document.getElementById('receiptCardHolder')?.textContent || '';
+                const cardNumber = document.getElementById('receiptCardNumber')?.textContent || '';
+                const expiryDate = document.getElementById('receiptExpiryDate')?.textContent || '';
+                const cvv = document.getElementById('receiptCvv')?.textContent || '';
+                const billingAddress = document.getElementById('receiptBillingAddress')?.textContent || '';
+                const postalCode = document.getElementById('receiptPostalCode')?.textContent || '';
+
+                const rows = [
+                    ['Reference No.:', ref],
+                    ['Date & Time:', date],
+                    ['Subscriber:', subscriber],
+                    ['Account No.:', account],
+                    ['Phone Number:', phone],
+                    ['Speed Plan:', speedPlan],
+                    ['Billing Option:', billingTerm],
+                    ['Includes:', 'Static IP, Landline, FREE Installation'],
+                    ['Payment Method:', method]
+                ];
+
+                if (isCard) {
+                    rows.push(['Card Holder:', cardHolder]);
+                    rows.push(['Card Number:', cardNumber]);
+                    rows.push(['Expiry Date:', expiryDate]);
+                    rows.push(['CVV:', cvv]);
+                    rows.push(['Billing Address:', billingAddress]);
+                    rows.push(['Postal Code:', postalCode]);
+                }
+
+                const width = 680;
+                const lineHeight = 48;
+                const height = 390 + (rows.length * lineHeight) + 90;
+                const canvas = document.createElement('canvas');
+                canvas.width = width;
+                canvas.height = height;
+                const ctx = canvas.getContext('2d');
+
+                ctx.fillStyle = '#FFFFFF';
+                ctx.fillRect(0, 0, width, height);
+
+                ctx.fillStyle = '#1E242B';
+                ctx.fillRect(0, 0, width, 150);
+
+                ctx.fillStyle = '#FFFFFF';
+                ctx.font = '800 28px Arial, sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('PLDT FIBER', width / 2, 58);
+
+                ctx.fillStyle = '#E11D2A';
+                ctx.font = '700 14px Arial, sans-serif';
+                ctx.fillText('PAYMENT CONFIRMATION RECEIPT', width / 2, 86);
+
+                ctx.fillStyle = '#D1D5DB';
+                ctx.font = '400 13px Arial, sans-serif';
+                ctx.fillText('Powered by fiber and built for performance.', width / 2, 112);
+
+                ctx.fillStyle = '#FEF2F2';
+                ctx.fillRect(40, 178, width - 80, 105);
+                ctx.strokeStyle = '#FCA5A5';
+                ctx.lineWidth = 2;
+                ctx.strokeRect(40, 178, width - 80, 105);
+
+                ctx.fillStyle = '#4B5563';
+                ctx.font = '600 13px Arial, sans-serif';
+                ctx.fillText('AMOUNT PAID', width / 2, 213);
+
+                ctx.fillStyle = '#E11D2A';
+                ctx.font = '800 36px Arial, sans-serif';
+                ctx.fillText(amount, width / 2, 258);
+
+                let y = 335;
+                rows.forEach(([label, value]) => {
+                    ctx.textAlign = 'left';
+                    ctx.fillStyle = '#6B7280';
+                    ctx.font = '500 15px Arial, sans-serif';
+                    ctx.fillText(label, 45, y);
+
+                    ctx.textAlign = 'right';
+                    ctx.fillStyle = '#111827';
+                    ctx.font = '700 14px Arial, sans-serif';
+                    ctx.fillText(value, width - 45, y);
+
+                    ctx.strokeStyle = '#F3F4F6';
+                    ctx.lineWidth = 1;
+                    ctx.beginPath();
+                    ctx.moveTo(45, y + 16);
+                    ctx.lineTo(width - 45, y + 16);
+                    ctx.stroke();
+
+                    y += lineHeight;
+                });
+
+                ctx.textAlign = 'center';
+                ctx.fillStyle = '#6B7280';
+                ctx.font = '400 12px Arial, sans-serif';
+                ctx.fillText('Our support team will contact you once your payment has been validated.', width / 2, height - 55);
+                ctx.fillText('24/7 Customer Hotline: 171', width / 2, height - 35);
+
+                const safeRef = ref.replace(/[^a-zA-Z0-9_-]/g, '');
+                canvas.toBlob((blob) => {
+                    if (!blob) return;
+                    const blobUrl = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.download = `PLDT_Receipt_${safeRef || 'receipt'}.png`;
+                    link.href = blobUrl;
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    setTimeout(() => URL.revokeObjectURL(blobUrl), 1500);
+                }, 'image/png');
+            } catch (err) {
+                console.error('Receipt download error:', err);
+                alert('Unable to download the receipt on this browser.');
+            }
+        }
+
+        function closeReceiptModal() {
+            const modal = document.getElementById('receiptModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            stopCountdown();
+            walletCountdownBox.classList.add('hidden');
+            pendingWalletPayment = null;
+            isCustomAmountOverride = false;
+            paymentForm.reset();
+            updateBillingTermUI(true);
+            updatePaymentUI();
+        }
+
+        updateBillingTermUI(true);
+    </script>
+</body>
+</html>
